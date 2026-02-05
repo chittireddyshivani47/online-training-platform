@@ -1,0 +1,20 @@
+{
+  "name": "your-package-name",
+  "version": "1.0.0",
+  "description": "A brief description of your package",
+  "keywords": ["keyword1", "keyword2"],
+  "author": "Your Name",
+  "license": "ISC",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.16.3",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
